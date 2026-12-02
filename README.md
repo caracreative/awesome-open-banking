@@ -57,6 +57,7 @@ If you see a package or project here that is no longer maintained or is not a go
 ## Account & IBAN Validation
 
 * [IBANforge](https://ibanforge.com) - REST API for IBAN validation (75+ countries, mod-97 checksum, BBAN parsing) and BIC/SWIFT lookup (121K+ entries from GLEIF). Free tier, x402 micropayments, MCP server for AI agents, self-hostable via Docker. [GitHub](https://github.com/cammac-creator/ibanforge)
+* [Sirenic](https://api.sirenic.eu/en) - REST API for supplier checks from official French and European registers: IBAN check (structure, check digits, bank identification), VAT number status at VIES, company identity and sanctions screening. Free API key (150 calls a month), x402 pay per call, remote MCP server for AI agents.
 
 ## API Aggregators
 
