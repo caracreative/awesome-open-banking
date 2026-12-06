@@ -37,6 +37,7 @@ If you see a package or project here that is no longer maintained or is not a go
 ## Remittance Services
   * [TransferWise](https://api-docs.transferwise.com/)
   * [RemitRadar](https://remitradar.com/Api/ApiDoc)
+  * [AllRatesToday](https://allratestoday.com/bank-exchange-rate-api/) - Exchange rate API with live mid-market rates and the buy/sell rates posted by 1,223 commercial banks in 124 countries.
 
 ## Payment Gateway
 
