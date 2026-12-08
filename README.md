@@ -53,6 +53,7 @@ If you see a package or project here that is no longer maintained or is not a go
   * [WePay](https://developer.wepay.com/)
   * [WeChat Pay](https://pay.weixin.qq.com/index.php/public/wechatpay_en/developers) - Wechat Pay allows merchants and businesses to integrate for Quick Pay, QR Code Payment, Official Account Payment or In-App Payment
   * [Adyen](https://docs.adyen.com/) - Adyen aggregates all Payment Gateway APIs
+  * [IMBA Wallet Agent API](https://api-docs.imbawallet.com/agent) - Ed25519-signed OpenAPI 3.0.3 and Streamable HTTP MCP (`https://github.com/IMBAwallet/agent-mcp`) for prepaid spend-only virtual Visa/Mastercard issuance, 150+ country travel eSIMs, 20,000+ gift cards, and KYT screening with zero crypto-withdrawal endpoints
 
 ## Account & IBAN Validation
 
