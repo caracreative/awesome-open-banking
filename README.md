@@ -58,6 +58,8 @@ If you see a package or project here that is no longer maintained or is not a go
 
 * [IBANforge](https://ibanforge.com) - REST API for IBAN validation (75+ countries, mod-97 checksum, BBAN parsing) and BIC/SWIFT lookup (121K+ entries from GLEIF). Free tier, x402 micropayments, MCP server for AI agents, self-hostable via Docker. [GitHub](https://github.com/cammac-creator/ibanforge)
 
+* [SepaCheck](https://checksepa.com/docs) - Free REST API for validating SEPA pain.001 and pain.008 payment files and reading camt.053/054 bank statements. [Website](https://checksepa.com/)
+
 ## API Aggregators
 
 *API Services that make it easy to access many Banking API Services*
