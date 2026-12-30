@@ -57,6 +57,7 @@ If you see a package or project here that is no longer maintained or is not a go
 ## Account & IBAN Validation
 
 * [IBANforge](https://ibanforge.com) - REST API for IBAN validation (75+ countries, mod-97 checksum, BBAN parsing) and BIC/SWIFT lookup (121K+ entries from GLEIF). Free tier, x402 micropayments, MCP server for AI agents, self-hostable via Docker. [GitHub](https://github.com/cammac-creator/ibanforge)
+* [IBAN Tool](https://www.ibantool.com/) - Free online IBAN validator, structure parser, and BIC/SWIFT checker covering 80+ countries with mod-97 checksum verification and no signup required.
 
 ## API Aggregators
 
